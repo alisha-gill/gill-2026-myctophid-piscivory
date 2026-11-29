@@ -22,7 +22,7 @@ number MFP-VUW-2303).
  
     Myctophid_diet.csv    — compiled diet dataset (416 records, 48 variables)
     Myctophid_traits.csv  — compiled species trait dataset (
-    MetaAnalysisV10.R     — R script to reproduce all models, tables, and figures
+    MetaAnalysisV7.R      — R script to reproduce all models, tables, and figures
     READ_ME.txt           — this file
  
 ---
@@ -111,7 +111,7 @@ eye morphologies, gill raker counts, jaw morphologies, and tooth morphologies.
 
 ## Code
  
-### MetaAnalysisV6.R
+### MetaAnalysisV7.R
  
 A fully annotated R script that reproduces all analyses, tables, and figures in
 the manuscript. The script is organised into seven sections:
